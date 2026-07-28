@@ -6,7 +6,6 @@ import vercel from "@astrojs/vercel";
 
 export default defineConfig({
   site: "https://shahwaiz.dev",
-  output: "server",
   adapter: vercel({
     webAnalytics: { enabled: true },
   }),
